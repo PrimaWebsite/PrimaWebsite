@@ -1,16 +1,39 @@
-## Hi there 👋
+Halo, saya Prima! 👋
 
-<!--
-**PrimaWebsite/PrimaWebsite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pengembang Front-End Pemula
 
-Here are some ideas to get you started:
+Saya sedang belajar dan mengembangkan kemampuan di bidang pembuatan website, khususnya Front-End Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya senang mencoba hal baru, mempelajari teknologi, dan membuat proyek sederhana untuk meningkatkan kemampuan coding.
+
+⸻
+
+🛠️ Teknologi yang Dipelajari
+
+* HTML
+* CSS
+* JavaScript
+* Git & GitHub
+
+📚 Sedang Mempelajari
+
+* Desain Website Responsif
+* JavaScript
+* Pengembangan Front-End
+
+🎯 Tujuan Saya
+
+* Membuat website yang sederhana dan bermanfaat.
+* Meningkatkan kemampuan pemrograman.
+* Mengembangkan berbagai proyek Front-End.
+* Terus belajar dan mengikuti perkembangan teknologi.
+
+⸻
+
+📫 Kontak
+
+GitHub: @MikaaWebsite
+
+⸻
+
+Terima kasih sudah mengunjungi profil saya! 👋
