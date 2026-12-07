@@ -1,39 +1,29 @@
-Halo, saya Prima! 👋
+Halo, Saya Kadek Setia Prima Adinatha.
+Bisa Di Panggil : Prima.
 
-Pengembang Front-End Pemula
+# Pengembangan Front-End Pemula.
 
-Saya sedang belajar dan mengembangkan kemampuan di bidang pembuatan website, khususnya Front-End Development.
+Saya sedang belajar mengembangkan kemampuan di bidang pembuatan website, khususnya Front-End Development.
+Dan saya senang mempelajari hal baru untuk meningkatkan kemampuan coding saya di bidang Front-End.
 
-Saya senang mencoba hal baru, mempelajari teknologi, dan membuat proyek sederhana untuk meningkatkan kemampuan coding.
-
-⸻
-
-🛠️ Teknologi yang Dipelajari
-
+# Skill
 * HTML
 * CSS
 * JavaScript
 * Git & GitHub
 
-📚 Sedang Mempelajari
-
+# Sedang Ingin Mempelajari
 * Desain Website Responsif
 * JavaScript
 * Pengembangan Front-End
 
-🎯 Tujuan Saya
-
+# Tujuan Saya Di Bidang Ini
 * Membuat website yang sederhana dan bermanfaat.
 * Meningkatkan kemampuan pemrograman.
 * Mengembangkan berbagai proyek Front-End.
 * Terus belajar dan mengikuti perkembangan teknologi.
 
-⸻
+# Kontak
+GitHub: @PrimaWebsite
 
-📫 Kontak
-
-GitHub: @MikaaWebsite
-
-⸻
-
-Terima kasih sudah mengunjungi profil saya! 👋
+Terima kasih telah mengunjungi profil yang sangat sederhana dari saya…
