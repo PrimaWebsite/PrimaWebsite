@@ -23,6 +23,6 @@ Dan saya senang mempelajari hal baru untuk meningkatkan kemampuan coding saya di
 * Terus belajar dan mengikuti perkembangan teknologi.
 
 # Kontak
-* GitHub: @PrimaWebsite⁠￼
+* GitHub: @PrimaWebsite
 
 Terima kasih telah mengunjungi profil yang sangat sederhana dari saya…
