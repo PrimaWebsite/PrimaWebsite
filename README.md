@@ -1,5 +1,4 @@
-Halo, Saya Kadek Setia Prima Adinatha.
-Bisa Di Panggil : Prima.
+Halo, Saya Kadek Setia Prima Adinatha.     Bisa Di Panggil: Prima.
 
 # Pengembangan Front-End Pemula.
 
@@ -24,6 +23,6 @@ Dan saya senang mempelajari hal baru untuk meningkatkan kemampuan coding saya di
 * Terus belajar dan mengikuti perkembangan teknologi.
 
 # Kontak
-GitHub: @PrimaWebsite
+* GitHub: @PrimaWebsite⁠￼
 
 Terima kasih telah mengunjungi profil yang sangat sederhana dari saya…
