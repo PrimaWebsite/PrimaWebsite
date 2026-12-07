@@ -1,4 +1,4 @@
-Halo, Saya Kadek Setia Prima Adinatha.     Bisa Di Panggil: Prima.
+Halo, Saya Kadek Setia Prima Adinatha.Bisa Di Panggil: Prima.
 
 # Pengembangan Front-End Pemula.
 
